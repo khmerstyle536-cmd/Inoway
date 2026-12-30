@@ -1,0 +1,13 @@
+<!doctype html><html lang="km"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INOWAY</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#285269"><meta name="apple-mobile-web-app-capable" content="yes">
+<style>html,body{margin:0;height:100%;background:#285269;color:#fff;font-family:sans-serif}iframe{border:0;width:100%;height:100%;display:block}p{padding:20px}</style>
+</head><body><script>
+const APP_URL = 'https://script.google.com/macros/s/AKfycbysNdfaY7ya5xgi2UXI74He-RS23BnZYKdZRd7dkTVI6GOXhdOu1puRDOZaeMSpza5uqw/exec';   // បិទភ្ជាប់លីង Web app (បញ្ចប់ដោយ /exec)
+if (APP_URL.startsWith('https://')) {
+  const f = document.createElement('iframe'); f.src = APP_URL; f.title = 'INOWAY'; document.body.append(f);
+} else document.body.innerHTML = '<p>សូមដាក់លីង Web app ក្នុង index.html</p>';
+</script></body></html>
